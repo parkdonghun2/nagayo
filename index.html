@@ -22,7 +22,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;bo
 .w{max-width:820px;margin:auto;padding-inline:max(16px,4vw)}
 h1,h2,h3,p{margin:0}[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style><script>
+</style><script>if(location.hostname==='parkdonghun2.github.io')location.replace('https://nagayo-zeta.vercel.app/')</script>
+<script>
 // Claude 밖에서 열면 브라우저의 한국어 음성으로 대신 읽는다
 if(!window.claude)window.claude={use:async n=>{
 if(n==='sample'){try{const r=await fetch('/api/agent');if(!r.ok||!(await r.json()).ready)return null}catch{return null}
